@@ -1,10 +1,10 @@
 {
   "schema_version": "1.0",
-  "last_run_at": "2026-11-28T08:40:10.281Z",
+  "last_run_at": "2026-11-29T08:18:00.360Z",
   "status": "checked",
   "sources": {
     "https://akari.vn/": {
-      "checked_at": "2026-11-28T08:39:58.831Z",
+      "checked_at": "2026-11-29T08:17:48.959Z",
       "last_status": "unchanged",
       "last_http_status": 200,
       "title": "Căn hộ Akari City Nam Long - 【Website Chính Thức】®",
@@ -20,11 +20,11 @@
         "location"
       ],
       "digest": "ecb4974f24506ec35c2a1c97317b",
-      "last_success_at": "2026-11-28T08:39:58.831Z",
+      "last_success_at": "2026-11-29T08:17:48.959Z",
       "reason": null
     },
     "https://bcons.com.vn/": {
-      "checked_at": "2026-11-28T08:40:02.834Z",
+      "checked_at": "2026-11-29T08:17:52.398Z",
       "last_status": "unchanged",
       "last_http_status": 200,
       "title": "Trang Chủ - CÔNG TY CỔ PHẦN ĐẦU TƯ XÂY DỰNG BCONS",
@@ -35,11 +35,11 @@
         "timeline"
       ],
       "digest": "8d5f3a09e6d279c1226c2f7e1635",
-      "last_success_at": "2026-11-28T08:40:02.834Z",
+      "last_success_at": "2026-11-29T08:17:52.398Z",
       "reason": null
     },
     "https://c-holdings.vn/the-felix": {
-      "checked_at": "2026-11-28T08:40:03.211Z",
+      "checked_at": "2026-11-29T08:17:53.618Z",
       "last_status": "unchanged",
       "last_http_status": 200,
       "title": "THE FELIX - Công ty cổ phần C-Holdings",
@@ -50,11 +50,11 @@
         "units_towers"
       ],
       "digest": "049943601611313533f639fe194d",
-      "last_success_at": "2026-11-28T08:40:03.211Z",
+      "last_success_at": "2026-11-29T08:17:53.618Z",
       "reason": null
     },
     "https://market.vinhomes.vn/phan-khu/glory-heights-vinhomes-grand-park": {
-      "checked_at": "2026-11-28T08:40:01.926Z",
+      "checked_at": "2026-11-29T08:17:51.985Z",
       "last_status": "unchanged",
       "last_http_status": 200,
       "title": "Glory Heights Vinhomes Grand Park - Giá & CSBH T11/2026",
@@ -70,11 +70,11 @@
         "location"
       ],
       "digest": "b3c0e306a21dfbc0a8017dd50610",
-      "last_success_at": "2026-11-28T08:40:01.926Z",
+      "last_success_at": "2026-11-29T08:17:51.985Z",
       "reason": null
     },
     "https://masterisehomes.com/": {
-      "checked_at": "2026-11-28T08:39:56.913Z",
+      "checked_at": "2026-11-29T08:17:45.479Z",
       "last_status": "no_project_text_on_official_page",
       "last_http_status": 200,
       "title": "Masterise Homes | A Member Of Masterise Group",
@@ -85,7 +85,7 @@
       "reason": null
     },
     "https://mizuki.vn/": {
-      "checked_at": "2026-11-28T08:39:58.202Z",
+      "checked_at": "2026-11-29T08:17:47.365Z",
       "last_status": "unchanged",
       "last_http_status": 200,
       "title": "Mizuki Park: Trang chính thức của Nam Long Group (Hose: NLG)",
@@ -94,11 +94,11 @@
       ],
       "signal_topics": [],
       "digest": "d0043cb5d75d0bc1744df22d8a12",
-      "last_success_at": "2026-11-28T08:39:58.202Z",
+      "last_success_at": "2026-11-29T08:17:47.365Z",
       "reason": null
     },
     "https://phatdat.com.vn/": {
-      "checked_at": "2026-11-28T08:40:03.726Z",
+      "checked_at": "2026-11-29T08:17:53.758Z",
       "last_status": "unchanged",
       "last_http_status": 200,
       "title": "Phát Đạt",
@@ -111,12 +111,12 @@
         "location"
       ],
       "digest": "556efbf37c6b6320547170845636",
-      "last_success_at": "2026-11-28T08:40:03.726Z",
+      "last_success_at": "2026-11-29T08:17:53.758Z",
       "reason": null
     },
     "https://phumyhung.vn/": {
-      "checked_at": "2026-11-28T08:39:58.100Z",
-      "last_status": "baseline_created",
+      "checked_at": "2026-11-29T08:17:46.843Z",
+      "last_status": "unchanged",
       "last_http_status": 200,
       "title": "Phú Mỹ Hưng | Đô thị văn minh hiện đại (Website chính thức)",
       "project_mentions": [
@@ -129,11 +129,11 @@
         "location"
       ],
       "digest": "4f83b7aaea6989d809b526fc109f",
-      "last_success_at": "2026-11-28T08:39:58.100Z",
+      "last_success_at": "2026-11-29T08:17:46.843Z",
       "reason": null
     },
     "https://sonkimland.vn/residential": {
-      "checked_at": "2026-11-28T08:39:54.173Z",
+      "checked_at": "2026-11-29T08:17:43.190Z",
       "last_status": "unchanged",
       "last_http_status": 200,
       "title": "Residential | SonKim Land",
@@ -146,11 +146,11 @@
         "location"
       ],
       "digest": "d6fb9f06a6dbfbb7ee007ab8edc6",
-      "last_success_at": "2026-11-28T08:39:54.173Z",
+      "last_success_at": "2026-11-29T08:17:43.190Z",
       "reason": null
     },
     "https://theorigami.vinhomes.vn/the-origami-park/": {
-      "checked_at": "2026-11-28T08:40:00.831Z",
+      "checked_at": "2026-11-29T08:17:49.966Z",
       "last_status": "unchanged",
       "last_http_status": 200,
       "title": "The Origami",
@@ -165,11 +165,11 @@
         "location"
       ],
       "digest": "78edbbfee9a3079d8bf29d35a86d",
-      "last_success_at": "2026-11-28T08:40:00.831Z",
+      "last_success_at": "2026-11-29T08:17:49.966Z",
       "reason": null
     },
     "https://vinhomes.vn/": {
-      "checked_at": "2026-11-28T08:39:57.034Z",
+      "checked_at": "2026-11-29T08:17:45.787Z",
       "last_status": "skipped_robots",
       "last_http_status": null,
       "title": null,
@@ -180,7 +180,7 @@
       "reason": "robots_http_403"
     },
     "https://vinhomes.vn/vi/vinhomes-grand-park": {
-      "checked_at": "2026-11-28T08:39:57.699Z",
+      "checked_at": "2026-11-29T08:17:46.443Z",
       "last_status": "skipped_robots",
       "last_http_status": null,
       "title": null,
@@ -191,7 +191,7 @@
       "reason": "robots_http_403"
     },
     "https://www.angia.com.vn/vi/du-an/du-an-dang-trien-khai/the-gio-riverside.html": {
-      "checked_at": "2026-11-28T08:40:06.840Z",
+      "checked_at": "2026-11-29T08:17:56.756Z",
       "last_status": "skipped_robots",
       "last_http_status": null,
       "title": null,
@@ -202,7 +202,7 @@
       "reason": "robots_unavailable_fetch failed"
     },
     "https://www.capitaland.com/vn/en/stay/residential-development-listing/sycamore.html": {
-      "checked_at": "2026-11-28T08:40:02.423Z",
+      "checked_at": "2026-11-29T08:17:51.557Z",
       "last_status": "unchanged",
       "last_http_status": 200,
       "title": "SYCAMORE | CapitaLand",
@@ -211,11 +211,11 @@
       ],
       "signal_topics": [],
       "digest": "ee93ee16c7109d850560d7f066b2",
-      "last_success_at": "2026-11-28T08:40:02.423Z",
+      "last_success_at": "2026-11-29T08:17:51.557Z",
       "reason": null
     },
     "https://www.dic.vn/du-an-dic-phoenix": {
-      "checked_at": "2026-11-28T08:40:07.995Z",
+      "checked_at": "2026-11-29T08:17:57.979Z",
       "last_status": "no_project_text_on_official_page",
       "last_http_status": 200,
       "title": "One moment, please...",
@@ -226,7 +226,7 @@
       "reason": null
     },
     "https://www.gamudaland.com.vn/vn/developments/township/eaton-park": {
-      "checked_at": "2026-11-28T08:39:55.898Z",
+      "checked_at": "2026-11-29T08:17:44.347Z",
       "last_status": "skipped_robots",
       "last_http_status": null,
       "title": null,
@@ -237,7 +237,7 @@
       "reason": "robots_unavailable_fetch failed"
     },
     "https://www.gamudaland.com.vn/vn/developments/township/elysian": {
-      "checked_at": "2026-11-28T08:39:56.513Z",
+      "checked_at": "2026-11-29T08:17:45.078Z",
       "last_status": "skipped_robots",
       "last_http_status": null,
       "title": null,
@@ -248,7 +248,7 @@
       "reason": "robots_unavailable_fetch failed"
     },
     "https://www.hungthinhcorp.com.vn/": {
-      "checked_at": "2026-11-28T08:40:07.741Z",
+      "checked_at": "2026-11-29T08:17:57.707Z",
       "last_status": "unchanged",
       "last_http_status": 200,
       "title": "Trang chủ - TẬP ĐOÀN HƯNG THỊNH",
@@ -257,11 +257,11 @@
       ],
       "signal_topics": [],
       "digest": "e2d4486bbc0ff4ca2ebc1552a889",
-      "last_success_at": "2026-11-28T08:40:07.741Z",
+      "last_success_at": "2026-11-29T08:17:57.707Z",
       "reason": null
     },
     "https://www.keppel.com/realestate/About-Us/Our-Projects/Vietnam": {
-      "checked_at": "2026-11-28T08:39:54.210Z",
+      "checked_at": "2026-11-29T08:17:43.217Z",
       "last_status": "unchanged",
       "last_http_status": 200,
       "title": "Vietnam | Keppel (Real Estate Division)",
@@ -274,11 +274,11 @@
         "units_towers"
       ],
       "digest": "832b18b2c248f96b7456b86f4650",
-      "last_success_at": "2026-11-28T08:39:54.210Z",
+      "last_success_at": "2026-11-29T08:17:43.217Z",
       "reason": null
     },
     "https://www.novaland.com.vn/the-sun-avenue": {
-      "checked_at": "2026-11-28T08:39:56.659Z",
+      "checked_at": "2026-11-29T08:17:45.103Z",
       "last_status": "unchanged",
       "last_http_status": 200,
       "title": "The Sun Avenue - Công ty Cổ phần Tập đoàn Đầu tư Địa ốc No Va (Mã CK: NVL)",
@@ -287,11 +287,11 @@
       ],
       "signal_topics": [],
       "digest": "7ebdb77f9bb4b113d3e65eea2f5f",
-      "last_success_at": "2026-11-28T08:39:56.659Z",
+      "last_success_at": "2026-11-29T08:17:45.103Z",
       "reason": null
     },
     "https://lephong.vn/vi-the-chu-dau-tu-nang-tam-du-an-the-emerald-68/": {
-      "checked_at": "2026-11-28T08:40:05.988Z",
+      "checked_at": "2026-11-29T08:17:56.357Z",
       "last_status": "no_project_text_on_official_page",
       "last_http_status": 200,
       "title": "One moment, please...",
@@ -302,7 +302,7 @@
       "reason": null
     },
     "https://refico.com.vn/vi/specialities/the-river/": {
-      "checked_at": "2026-11-28T08:39:54.211Z",
+      "checked_at": "2026-11-29T08:17:43.218Z",
       "last_status": "no_project_text_on_official_page",
       "last_http_status": 200,
       "title": "THE RIVER Từ Refico",
@@ -318,7 +318,7 @@
       "reason": null
     },
     "https://www.capitaland.com/vn/en/stay/residential-development-listing/vista-verde.html": {
-      "checked_at": "2026-11-28T08:40:00.317Z",
+      "checked_at": "2026-11-29T08:17:49.409Z",
       "last_status": "unchanged",
       "last_http_status": 200,
       "title": "Vista Verde | CapitaLand",
@@ -327,7 +327,7 @@
       ],
       "signal_topics": [],
       "digest": "121d97d4f2c1cbdb46a92ec99208",
-      "last_success_at": "2026-11-28T08:40:00.317Z",
+      "last_success_at": "2026-11-29T08:17:49.409Z",
       "reason": null
     }
   },
@@ -335,7 +335,7 @@
     "metropole": {
       "name": "The Metropole Thu Thiem",
       "official_brand_site": "https://sonkimland.vn/residential",
-      "last_checked_at": "2026-11-28T08:39:54.173Z",
+      "last_checked_at": "2026-11-29T08:17:43.190Z",
       "monitor_status": "unchanged",
       "explicit_project_mention": true,
       "auto_published_facts": 0
@@ -343,7 +343,7 @@
     "empire": {
       "name": "Empire City Thu Thiem",
       "official_brand_site": "https://www.keppel.com/realestate/About-Us/Our-Projects/Vietnam",
-      "last_checked_at": "2026-11-28T08:39:54.210Z",
+      "last_checked_at": "2026-11-29T08:17:43.217Z",
       "monitor_status": "unchanged",
       "explicit_project_mention": true,
       "auto_published_facts": 0
@@ -351,7 +351,7 @@
     "river": {
       "name": "The River Thu Thiem",
       "official_brand_site": "https://refico.com.vn/vi/specialities/the-river/",
-      "last_checked_at": "2026-11-28T08:39:54.211Z",
+      "last_checked_at": "2026-11-29T08:17:43.218Z",
       "monitor_status": "no_project_text_on_official_page",
       "explicit_project_mention": false,
       "auto_published_facts": 0
@@ -367,7 +367,7 @@
     "eaton": {
       "name": "Eaton Park",
       "official_brand_site": "https://www.gamudaland.com.vn/vn/developments/township/eaton-park",
-      "last_checked_at": "2026-11-28T08:39:55.898Z",
+      "last_checked_at": "2026-11-29T08:17:44.347Z",
       "monitor_status": "skipped_robots",
       "explicit_project_mention": false,
       "auto_published_facts": 0
@@ -375,7 +375,7 @@
     "sunavenue": {
       "name": "The Sun Avenue",
       "official_brand_site": "https://www.novaland.com.vn/the-sun-avenue",
-      "last_checked_at": "2026-11-28T08:39:56.659Z",
+      "last_checked_at": "2026-11-29T08:17:45.103Z",
       "monitor_status": "unchanged",
       "explicit_project_mention": true,
       "auto_published_facts": 0
@@ -383,7 +383,7 @@
     "masterithaodien": {
       "name": "Masteri Thao Dien",
       "official_brand_site": "https://masterisehomes.com/",
-      "last_checked_at": "2026-11-28T08:39:56.913Z",
+      "last_checked_at": "2026-11-29T08:17:45.479Z",
       "monitor_status": "no_project_text_on_official_page",
       "explicit_project_mention": false,
       "auto_published_facts": 0
@@ -391,7 +391,7 @@
     "gatewaythaodien": {
       "name": "Gateway Thao Dien",
       "official_brand_site": "https://sonkimland.vn/residential",
-      "last_checked_at": "2026-11-28T08:39:54.173Z",
+      "last_checked_at": "2026-11-29T08:17:43.190Z",
       "monitor_status": "unchanged",
       "explicit_project_mention": true,
       "auto_published_facts": 0
@@ -399,7 +399,7 @@
     "vcp": {
       "name": "Vinhomes Central Park",
       "official_brand_site": "https://vinhomes.vn/",
-      "last_checked_at": "2026-11-28T08:39:57.034Z",
+      "last_checked_at": "2026-11-29T08:17:45.787Z",
       "monitor_status": "skipped_robots",
       "explicit_project_mention": false,
       "auto_published_facts": 0
@@ -407,7 +407,7 @@
     "mcp": {
       "name": "Masteri Centre Point",
       "official_brand_site": "https://masterisehomes.com/",
-      "last_checked_at": "2026-11-28T08:39:56.913Z",
+      "last_checked_at": "2026-11-29T08:17:45.479Z",
       "monitor_status": "no_project_text_on_official_page",
       "explicit_project_mention": false,
       "auto_published_facts": 0
@@ -415,7 +415,7 @@
     "lumiere": {
       "name": "Lumiere Boulevard",
       "official_brand_site": "https://masterisehomes.com/",
-      "last_checked_at": "2026-11-28T08:39:56.913Z",
+      "last_checked_at": "2026-11-29T08:17:45.479Z",
       "monitor_status": "no_project_text_on_official_page",
       "explicit_project_mention": false,
       "auto_published_facts": 0
@@ -423,7 +423,7 @@
     "vingrand": {
       "name": "Vinhomes Grand Park (tong the)",
       "official_brand_site": "https://vinhomes.vn/vi/vinhomes-grand-park",
-      "last_checked_at": "2026-11-28T08:39:57.699Z",
+      "last_checked_at": "2026-11-29T08:17:46.443Z",
       "monitor_status": "skipped_robots",
       "explicit_project_mention": false,
       "auto_published_facts": 0
@@ -431,15 +431,15 @@
     "midtown": {
       "name": "Midtown Phu My Hung",
       "official_brand_site": "https://phumyhung.vn/",
-      "last_checked_at": "2026-11-28T08:39:58.100Z",
-      "monitor_status": "baseline_created",
+      "last_checked_at": "2026-11-29T08:17:46.843Z",
+      "monitor_status": "unchanged",
       "explicit_project_mention": true,
       "auto_published_facts": 0
     },
     "celesta": {
       "name": "Celesta Rise",
       "official_brand_site": "https://www.keppel.com/realestate/About-Us/Our-Projects/Vietnam",
-      "last_checked_at": "2026-11-28T08:39:54.210Z",
+      "last_checked_at": "2026-11-29T08:17:43.217Z",
       "monitor_status": "unchanged",
       "explicit_project_mention": true,
       "auto_published_facts": 0
@@ -447,7 +447,7 @@
     "mizuki": {
       "name": "Mizuki Park - can ho",
       "official_brand_site": "https://mizuki.vn/",
-      "last_checked_at": "2026-11-28T08:39:58.202Z",
+      "last_checked_at": "2026-11-29T08:17:47.365Z",
       "monitor_status": "unchanged",
       "explicit_project_mention": true,
       "auto_published_facts": 0
@@ -455,7 +455,7 @@
     "akari": {
       "name": "Akari City",
       "official_brand_site": "https://akari.vn/",
-      "last_checked_at": "2026-11-28T08:39:58.831Z",
+      "last_checked_at": "2026-11-29T08:17:48.959Z",
       "monitor_status": "unchanged",
       "explicit_project_mention": true,
       "auto_published_facts": 0
@@ -463,7 +463,7 @@
     "vista": {
       "name": "Vista Verde",
       "official_brand_site": "https://www.capitaland.com/vn/en/stay/residential-development-listing/vista-verde.html",
-      "last_checked_at": "2026-11-28T08:40:00.317Z",
+      "last_checked_at": "2026-11-29T08:17:49.409Z",
       "monitor_status": "unchanged",
       "explicit_project_mention": true,
       "auto_published_facts": 0
@@ -471,7 +471,7 @@
     "palmheights": {
       "name": "Palm Heights",
       "official_brand_site": "https://www.keppel.com/realestate/About-Us/Our-Projects/Vietnam",
-      "last_checked_at": "2026-11-28T08:39:54.210Z",
+      "last_checked_at": "2026-11-29T08:17:43.217Z",
       "monitor_status": "unchanged",
       "explicit_project_mention": true,
       "auto_published_facts": 0
@@ -479,7 +479,7 @@
     "origami": {
       "name": "The Origami - Grand Park",
       "official_brand_site": "https://theorigami.vinhomes.vn/the-origami-park/",
-      "last_checked_at": "2026-11-28T08:40:00.831Z",
+      "last_checked_at": "2026-11-29T08:17:49.966Z",
       "monitor_status": "unchanged",
       "explicit_project_mention": true,
       "auto_published_facts": 0
@@ -487,7 +487,7 @@
     "glory": {
       "name": "Glory Heights - Grand Park",
       "official_brand_site": "https://market.vinhomes.vn/phan-khu/glory-heights-vinhomes-grand-park",
-      "last_checked_at": "2026-11-28T08:40:01.926Z",
+      "last_checked_at": "2026-11-29T08:17:51.985Z",
       "monitor_status": "unchanged",
       "explicit_project_mention": true,
       "auto_published_facts": 0
@@ -495,7 +495,7 @@
     "bcons": {
       "name": "Bcons City",
       "official_brand_site": "https://bcons.com.vn/",
-      "last_checked_at": "2026-11-28T08:40:02.834Z",
+      "last_checked_at": "2026-11-29T08:17:52.398Z",
       "monitor_status": "unchanged",
       "explicit_project_mention": true,
       "auto_published_facts": 0
@@ -503,7 +503,7 @@
     "felix": {
       "name": "The Felix",
       "official_brand_site": "https://c-holdings.vn/the-felix",
-      "last_checked_at": "2026-11-28T08:40:03.211Z",
+      "last_checked_at": "2026-11-29T08:17:53.618Z",
       "monitor_status": "unchanged",
       "explicit_project_mention": true,
       "auto_published_facts": 0
@@ -511,7 +511,7 @@
     "lapura": {
       "name": "La Pura",
       "official_brand_site": "https://phatdat.com.vn/",
-      "last_checked_at": "2026-11-28T08:40:03.726Z",
+      "last_checked_at": "2026-11-29T08:17:53.758Z",
       "monitor_status": "unchanged",
       "explicit_project_mention": true,
       "auto_published_facts": 0
@@ -519,7 +519,7 @@
     "emerald": {
       "name": "The Emerald 68",
       "official_brand_site": "https://lephong.vn/vi-the-chu-dau-tu-nang-tam-du-an-the-emerald-68/",
-      "last_checked_at": "2026-11-28T08:40:05.988Z",
+      "last_checked_at": "2026-11-29T08:17:56.357Z",
       "monitor_status": "no_project_text_on_official_page",
       "explicit_project_mention": false,
       "auto_published_facts": 0
@@ -535,7 +535,7 @@
     "sungio": {
       "name": "The Gio Riverside",
       "official_brand_site": "https://www.angia.com.vn/vi/du-an/du-an-dang-trien-khai/the-gio-riverside.html",
-      "last_checked_at": "2026-11-28T08:40:06.840Z",
+      "last_checked_at": "2026-11-29T08:17:56.756Z",
       "monitor_status": "skipped_robots",
       "explicit_project_mention": false,
       "auto_published_facts": 0
@@ -543,7 +543,7 @@
     "sycamore": {
       "name": "Sycamore - can ho",
       "official_brand_site": "https://www.capitaland.com/vn/en/stay/residential-development-listing/sycamore.html",
-      "last_checked_at": "2026-11-28T08:40:02.423Z",
+      "last_checked_at": "2026-11-29T08:17:51.557Z",
       "monitor_status": "unchanged",
       "explicit_project_mention": true,
       "auto_published_facts": 0
@@ -559,7 +559,7 @@
     "melody": {
       "name": "Vung Tau Melody",
       "official_brand_site": "https://www.hungthinhcorp.com.vn/",
-      "last_checked_at": "2026-11-28T08:40:07.741Z",
+      "last_checked_at": "2026-11-29T08:17:57.707Z",
       "monitor_status": "unchanged",
       "explicit_project_mention": true,
       "auto_published_facts": 0
@@ -567,7 +567,7 @@
     "phoenix": {
       "name": "DIC Phoenix",
       "official_brand_site": "https://www.dic.vn/du-an-dic-phoenix",
-      "last_checked_at": "2026-11-28T08:40:07.995Z",
+      "last_checked_at": "2026-11-29T08:17:57.979Z",
       "monitor_status": "no_project_text_on_official_page",
       "explicit_project_mention": false,
       "auto_published_facts": 0
@@ -583,7 +583,7 @@
     "elysian": {
       "name": "Elysian",
       "official_brand_site": "https://www.gamudaland.com.vn/vn/developments/township/elysian",
-      "last_checked_at": "2026-11-28T08:39:56.513Z",
+      "last_checked_at": "2026-11-29T08:17:45.078Z",
       "monitor_status": "skipped_robots",
       "explicit_project_mention": false,
       "auto_published_facts": 0
