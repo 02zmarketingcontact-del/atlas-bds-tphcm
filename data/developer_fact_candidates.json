@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "last_run_at": "2026-12-19T05:55:27.520Z",
+  "last_run_at": "2026-12-20T05:54:02.577Z",
   "review_state": "unverified_research_candidates_only",
   "source_preference": "issuer project-specific official pages first",
   "auto_published_project_facts": 0,
@@ -14,7 +14,7 @@
       "source_url": "https://akari.vn/",
       "status": "UNVERIFIED_REVIEW_REQUIRED",
       "evidence_method": "limited_public_official_page_regex",
-      "observed_at": "2026-12-19T05:55:17.558Z"
+      "observed_at": "2026-12-20T05:53:50.196Z"
     },
     {
       "project_id": "glory",
@@ -24,7 +24,7 @@
       "source_url": "https://market.vinhomes.vn/phan-khu/glory-heights-vinhomes-grand-park",
       "status": "UNVERIFIED_REVIEW_REQUIRED",
       "evidence_method": "limited_public_official_page_regex",
-      "observed_at": "2026-12-19T05:55:19.098Z"
+      "observed_at": "2026-12-20T05:53:51.711Z"
     },
     {
       "project_id": "glory",
@@ -34,7 +34,7 @@
       "source_url": "https://market.vinhomes.vn/phan-khu/glory-heights-vinhomes-grand-park",
       "status": "UNVERIFIED_REVIEW_REQUIRED",
       "evidence_method": "limited_public_official_page_regex",
-      "observed_at": "2026-12-19T05:55:19.098Z"
+      "observed_at": "2026-12-20T05:53:51.711Z"
     },
     {
       "project_id": "origami",
@@ -44,17 +44,7 @@
       "source_url": "https://theorigami.vinhomes.vn/the-origami-park/",
       "status": "UNVERIFIED_REVIEW_REQUIRED",
       "evidence_method": "limited_public_official_page_regex",
-      "observed_at": "2026-12-19T05:55:18.216Z"
-    },
-    {
-      "project_id": "phoenix",
-      "field": "apartment_count",
-      "raw_candidate": "1.226",
-      "reported_unit": "căn hộ",
-      "source_url": "https://www.dic.vn/du-an-dic-phoenix",
-      "status": "UNVERIFIED_REVIEW_REQUIRED",
-      "evidence_method": "limited_public_official_page_regex",
-      "observed_at": "2026-12-19T05:55:27.107Z"
+      "observed_at": "2026-12-20T05:53:51.440Z"
     }
   ],
   "caveats": [
